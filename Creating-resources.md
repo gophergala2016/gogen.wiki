@@ -1,5 +1,3 @@
-## Creating resources
-
 Resources are base components that are used in Gogen generators as input. Generators can also create resources that can be usen in pipes by other generators.
 
 Gogen package provides base set of **Resources**:
